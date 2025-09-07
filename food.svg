@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- 苹果基本形状 -->
+  <circle cx="50" cy="55" r="40" fill="#FF5722" />
+  
+  <!-- 苹果顶部凹陷 -->
+  <path d="M30,40 Q50,20 70,40" fill="#FF5722" />
+  
+  <!-- 苹果叶子 -->
+  <path d="M50,25 Q60,15 65,25 Q55,30 50,25" fill="#4CAF50" />
+  
+  <!-- 苹果茎 -->
+  <rect x="48" y="25" width="4" height="10" fill="#795548" />
+  
+  <!-- 高光 -->
+  <circle cx="35" cy="45" r="10" fill="white" opacity="0.3" />
+</svg>

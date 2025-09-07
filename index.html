@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-card">
+            <h1>贪吃蛇游戏</h1>
+            
+            <!-- 分数板 -->
+            <div class="score-board">
+                <div class="score-pill">
+                    <span>得分: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-pill high-score">
+                    <span>最高分: </span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        
+        <!-- 游戏区域 -->
+        <canvas id="game" width="400" height="400"></canvas>
+        
+        <!-- 速度控制 -->
+        <div class="speed-control">
+            <p>游戏速度: <span id="speed-value">3</span></p>
+            <div class="speed-slider-container">
+                <input type="range" min="1" max="5" value="3" class="speed-slider" id="speed-slider">
+            </div>
+            <div class="speed-labels">
+                <span>慢</span>
+                <span>快</span>
+            </div>
+        </div>
+        
+        <!-- 按钮组 -->
+        <div class="button-group">
+            <button id="start-btn" class="rect-btn green">开始游戏</button>
+            <button id="pause-btn" class="rect-btn orange">暂停</button>
+            <button id="restart-btn" class="rect-btn red">重新开始</button>
+        </div>
+        
+        <!-- 游戏说明 -->
+        <div class="game-instructions">
+            <p>游戏说明:</p>
+            <p>使用方向键控制蛇的移动方向</p>
+            <p>吃到食物可以增加分数</p>
+            <p>避免撞墙或撞到自己的身体</p>
+        </div>
+    </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
